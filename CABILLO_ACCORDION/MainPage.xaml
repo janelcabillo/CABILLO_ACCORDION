@@ -1,0 +1,584 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:CABILLO_ACCORDION"
+             x:Class="CABILLO_ACCORDION.MainPage"
+             xmlns:syncfusion="clr-namespace:Syncfusion.Maui.Accordion;assembly=Syncfusion.Maui.Expander">
+    <ContentPage.Content>
+        <syncfusion:SfAccordion >
+            <syncfusion:SfAccordion.Items>
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Nel Pial" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                                        Grid.Row="0"
+                                        Grid.Column="0"
+                                        Padding="0"
+                                        Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="BasakSanNicolas C.C" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="ccs.janelcabillo@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="10/04/2005" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="19" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+                                            FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+                                                Text="Nel Pial, a student of Asian College of Technology, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+                                                   FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+                                                   VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0912 345 678" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Marc Tan" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                                        Grid.Row="0"
+                                        Grid.Column="0"
+                                        Padding="0"
+                                        Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Mambaling C.C" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="marctan@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="09/23/2004" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="20" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+                            FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+                                Text="Marc Tan, a student of Asian College of Technology, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+                                   FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+                                   VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0991 234 567" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Mechelle Ann Ouano" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                                        Grid.Row="0"
+                                        Grid.Column="0"
+                                        Padding="0"
+                                        Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Cabancalan M.C" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="mechelleouano@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="09/05/2004" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="20" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+            FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+                Text="Mechelle Ann Ouano, a student of Cebu Normal University, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+                   FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+                   VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0908 321 654" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Cokie Saguban" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Padding="0"
+                            Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Cabancalan M.C" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="cokiesaguban@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="08/14/2004" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="20" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+    Text="Cokie Saguban, a student of Cebu Normal University, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+       FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+       VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0945 667 889" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Mherian Patunob" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Padding="0"
+                            Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Cortes M.C" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="mherianpatunob@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="01/20/2004" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="20" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+    Text="Mherian Patunob, a student of Cebu Tech University, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+       FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+       VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0900 007 001" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Hannah Jane Galvez" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Padding="0"
+                            Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Cyco C.C" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="hoonnee@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="03/13/2008" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="14" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+    Text="Hannah Jane Galvez, a student of MCA, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+       FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+       VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0978 456 123" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Janet Alfanta" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Padding="0"
+                            Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Tuyan" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="ccs.janetalfanta@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="11/03/2003" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="22" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+    Text="Janet Alfanta, a student of Asian College of Technology, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+       FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+       VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0900 999 333" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Renno Maturan" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Padding="0"
+                            Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Bulacao" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="renno@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="04/29/2004" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="21" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+    Text="Renno Maturan, a student of Asian College of Technology, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+       FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+       VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0920 898 565" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Samantha Sade" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Padding="0"
+                            Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Cabancalan M.C" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="sam@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="10/20/2005" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="19" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+    Text="Samantha Sade, a student of Cebu Tech University, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+       FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+       VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0999 666 444" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+                <syncfusion:AccordionItem>
+                    <syncfusion:AccordionItem.Header>
+                        <Grid  HeightRequest="48">
+                            <Label Text="Marcus Jan" Margin="16,14,0,14" CharacterSpacing="0.25" FontFamily="Roboto-Regular"  FontSize="14" />
+                        </Grid>
+                    </syncfusion:AccordionItem.Header>
+                    <syncfusion:AccordionItem.Content>
+                        <Grid ColumnSpacing="10" RowSpacing="2" BackgroundColor="Black"  >
+                            <Grid Margin="16,6,0,0">
+                                <Grid.Resources>
+                                    <Style TargetType="Label">
+                                        <Setter Property="FontFamily" Value="Roboto-Regular"/>
+                                    </Style>
+                                </Grid.Resources>
+                                <Grid.RowDefinitions >
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="25"/>
+                                    <RowDefinition Height="{OnPlatform Default=90,Android=90,WinUI=70, iOS=100,MacCatalyst=70 }"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="100"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.RowSpan="4"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Padding="0"
+                            Margin="0,0,0,7">
+                                    <Image  Source="cat.jpg" />
+                                </Border>
+                                <Label Text="Address: " Grid.Column="1" Grid.Row="0" Margin="6,0,0,0"/>
+                                <Label Text="Cortes M.C" Grid.Row="0" Grid.Column="2"/>
+                                <Label Text="Email: " Grid.Row="1" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="marcus@gmail.com" Grid.Row="1" Grid.Column="2"/>
+                                <Label Text="Date Of Birth: " Grid.Row="2" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="03/21/2004" Grid.Row="2" Grid.Column="2"/>
+                                <Label Text="Age: " Grid.Row="3" Grid.Column="1" Margin="6,0,0,0"/>
+                                <Label Text="20" Grid.Row="3" Grid.Column="2"/>
+                                <Label Padding="0,10,0,10" Grid.Row="4" Grid.ColumnSpan="3"  LineBreakMode="WordWrap"  
+FontSize="14" CharacterSpacing="0.25" VerticalTextAlignment="Center" 
+    Text="Marcus Jan, a student of Cebu Normal University, is a driven and imaginative learner who transforms every challenge into an opportunity to innovate and grow.">
+                                </Label>
+                                <StackLayout Grid.Row="5" Orientation="Horizontal" Margin="0,0,0,12">
+                                    <Label Text="&#xe700;" FontSize="16" Margin="0,2,2,2"
+       FontFamily='{OnPlatform Android=AccordionFontIcons.ttf#,WinUI=AccordionFontIcons.ttf#AccordionFontIcons,MacCatalyst=AccordionFontIcons,iOS=AccordionFontIcons}'
+       VerticalOptions="Center" VerticalTextAlignment="Center"/>
+                                    <Label Text="0999 111 222" Grid.Column="1" VerticalOptions="Center" CharacterSpacing="0.25" FontSize="14"/>
+                                </StackLayout>
+                            </Grid>
+                        </Grid>
+                    </syncfusion:AccordionItem.Content>
+                </syncfusion:AccordionItem>
+
+            </syncfusion:SfAccordion.Items>
+        </syncfusion:SfAccordion>
+    </ContentPage.Content>
+</ContentPage>
+                       
